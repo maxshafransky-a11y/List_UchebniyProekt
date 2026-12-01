@@ -1,0 +1,9 @@
+{
+  "name": "local-print-forms",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "handlebars": "4.7.10",
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+.ocr-venv/
+.runtime/
+node_modules/
+__pycache__/
+ingest_data/
+print_forms/templates/
+.env*
+*.pyc
+*.sqlite*

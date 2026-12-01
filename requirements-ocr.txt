@@ -1,0 +1,2 @@
+# У OCRmyPDF своя версия pdfminer-six. Устанавливать в отдельное .ocr-venv.
+ocrmypdf==17.8.1

@@ -1,0 +1,392 @@
+[
+  {
+    "case": "C01",
+    "input": "Запрос на поставку: труба 57×3,5 мм, сталь 20, 120 м.",
+    "seconds": 5.0,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": true,
+    "csv_status": 200,
+    "audit": {
+      "id": "244b9497585646c5bbbda36e9b43c054",
+      "status": "success"
+    },
+    "response": {
+      "id": "244b9497585646c5bbbda36e9b43c054",
+      "escalate": false,
+      "reasons": [],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 57.0,
+          "wall_mm": 3.5,
+          "steel_grade": "20",
+          "quantity": 120.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Запрос на поставку: труба 57×3,5 мм, сталь 20, 120 м."
+        }
+      ],
+      "confidence": "high",
+      "draft": "Добрый день! Получили заявку: позиция 1: труба 57×3.5 мм, сталь 20, 120 м.",
+      "csv": "244b9497585646c5bbbda36e9b43c054.csv"
+    }
+  },
+  {
+    "case": "C02",
+    "input": "1. Труба Ø76×4 мм, сталь 20 — 60 м.\n2. Труба Ø89×5 мм, сталь 09Г2С — 12 шт.",
+    "seconds": 9.06,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": true,
+    "csv_status": 200,
+    "audit": {
+      "id": "1cc89cc890264f11bf29742fa3c53c70",
+      "status": "success"
+    },
+    "response": {
+      "id": "1cc89cc890264f11bf29742fa3c53c70",
+      "escalate": false,
+      "reasons": [],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 76.0,
+          "wall_mm": 4.0,
+          "steel_grade": "20",
+          "quantity": 60.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "1. Труба Ø76×4 мм, сталь 20 — 60 м."
+        },
+        {
+          "name": "труба",
+          "diameter_mm": 89.0,
+          "wall_mm": 5.0,
+          "steel_grade": "09Г2С",
+          "quantity": 12.0,
+          "unit": "шт",
+          "sku": null,
+          "gost": null,
+          "source": "2. Труба Ø89×5 мм, сталь 09Г2С — 12 шт."
+        }
+      ],
+      "confidence": "high",
+      "draft": "Добрый день! Получили заявку: позиция 1: труба 76×4 мм, сталь 20, 60 м; позиция 2: труба 89×5 мм, сталь 09Г2С, 12 шт.",
+      "csv": "1cc89cc890264f11bf29742fa3c53c70.csv"
+    }
+  },
+  {
+    "case": "C03",
+    "input": "Труба наружный диаметр 108 мм, стенка 4,5 мм. Марка стали 20. Количество 12,5 м.",
+    "seconds": 5.25,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": true,
+    "csv_status": 200,
+    "audit": {
+      "id": "fccfbccf20a843d4b6b50a0e25823b81",
+      "status": "success"
+    },
+    "response": {
+      "id": "fccfbccf20a843d4b6b50a0e25823b81",
+      "escalate": false,
+      "reasons": [],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 108.0,
+          "wall_mm": 4.5,
+          "steel_grade": "20",
+          "quantity": 12.5,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Труба наружный диаметр 108 мм, стенка 4,5 мм. Марка стали 20. Количество 12,5 м."
+        }
+      ],
+      "confidence": "high",
+      "draft": "Добрый день! Получили заявку: позиция 1: труба 108×4.5 мм, сталь 20, 12.5 м.",
+      "csv": "fccfbccf20a843d4b6b50a0e25823b81.csv"
+    }
+  },
+  {
+    "case": "C04",
+    "input": "Артикул 00125: труба 32×3 мм, ст. 20, ГОСТ 8734-75, 8 шт.",
+    "seconds": 5.39,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": true,
+    "csv_status": 200,
+    "audit": {
+      "id": "68e5327af0c94a15a924944631e00f32",
+      "status": "success"
+    },
+    "response": {
+      "id": "68e5327af0c94a15a924944631e00f32",
+      "escalate": false,
+      "reasons": [],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 32.0,
+          "wall_mm": 3.0,
+          "steel_grade": "20",
+          "quantity": 8.0,
+          "unit": "шт",
+          "sku": "00125",
+          "gost": "8734-75",
+          "source": "Артикул 00125: труба 32×3 мм, ст. 20, ГОСТ 8734-75, 8 шт."
+        }
+      ],
+      "confidence": "high",
+      "draft": "Добрый день! Получили заявку: позиция 1: труба 32×3 мм, сталь 20, 8 шт.",
+      "csv": "68e5327af0c94a15a924944631e00f32.csv"
+    }
+  },
+  {
+    "case": "C05",
+    "input": "Поз. 1 — труба 57×3,5 мм, сталь 20, 120 м.\nПоз. 2 — труба Ø76 мм, сталь 20, 60 м.",
+    "seconds": 8.58,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "bccd1ae6f57b41e3af18a0057ed36659",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "bccd1ae6f57b41e3af18a0057ed36659",
+      "escalate": true,
+      "reasons": [
+        "Позиция 2: уточните толщину стенки."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 57.0,
+          "wall_mm": 3.5,
+          "steel_grade": "20",
+          "quantity": 120.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Поз. 1 — труба 57×3,5 мм, сталь 20, 120 м."
+        },
+        {
+          "name": "труба",
+          "diameter_mm": 76.0,
+          "wall_mm": null,
+          "steel_grade": "20",
+          "quantity": 60.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Поз. 2 — труба Ø76 мм, сталь 20, 60 м."
+        }
+      ],
+      "confidence": "high",
+      "draft": "Добрый день! Позиция 2: уточните толщину стенки.",
+      "csv": null
+    }
+  },
+  {
+    "case": "C06",
+    "input": "Прошу трубу 48×3 мм в количестве 18 м. Марку стали пока не указали.",
+    "seconds": 4.64,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "f9cea8bdee6a4eaaa2d1340201dbdc3c",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "f9cea8bdee6a4eaaa2d1340201dbdc3c",
+      "escalate": true,
+      "reasons": [
+        "Позиция 1: уточните марку стали.",
+        "Низкая или недостаточная уверенность модели: требуется проверка менеджера."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 48.0,
+          "wall_mm": 3.0,
+          "steel_grade": null,
+          "quantity": 18.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Прошу трубу 48×3 мм в количестве 18 м. Марку стали пока не указали."
+        }
+      ],
+      "confidence": "medium",
+      "draft": "Добрый день! Позиция 1: уточните марку стали. Низкая или недостаточная уверенность модели: требуется проверка менеджера.",
+      "csv": null
+    }
+  },
+  {
+    "case": "C07",
+    "input": "Труба 60×4 мм, сталь 20, количество 24. Единица измерения в заявке не указана.",
+    "seconds": 4.73,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "970045c793ea458a9864b4bf5ef78eb4",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "970045c793ea458a9864b4bf5ef78eb4",
+      "escalate": true,
+      "reasons": [
+        "Позиция 1: уточните единицу количества.",
+        "Низкая или недостаточная уверенность модели: требуется проверка менеджера."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 60.0,
+          "wall_mm": 4.0,
+          "steel_grade": "20",
+          "quantity": 24.0,
+          "unit": null,
+          "sku": null,
+          "gost": null,
+          "source": "Труба 60×4 мм, сталь 20, количество 24. Единица измерения в заявке не указана."
+        }
+      ],
+      "confidence": "medium",
+      "draft": "Добрый день! Позиция 1: уточните единицу количества. Низкая или недостаточная уверенность модели: требуется проверка менеджера.",
+      "csv": null
+    }
+  },
+  {
+    "case": "C08",
+    "input": "Поз. 1 — труба Ø89 мм, стенка 4 мм, сталь 20, 20 м. В примечании к позиции 1 указана толщина стенки 5 мм, подтверждения нет.",
+    "seconds": 5.0,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "3bbfac240f5c46a3bb543018cd91b254",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "3bbfac240f5c46a3bb543018cd91b254",
+      "escalate": true,
+      "reasons": [
+        "Позиция 1: значение не подтверждено исходной строкой; уточните толщину стенки.",
+        "Низкая или недостаточная уверенность модели: требуется проверка менеджера."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 89.0,
+          "wall_mm": null,
+          "steel_grade": "20",
+          "quantity": 20.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Поз. 1 — труба Ø89 мм, стенка 4 мм, сталь 20, 20 м. В примечании к позиции 1 указана толщина стенки 5 мм, подтверждения нет."
+        }
+      ],
+      "confidence": "medium",
+      "draft": "Добрый день! Позиция 1: значение не подтверждено исходной строкой; уточните толщину стенки. Низкая или недостаточная уверенность модели: требуется проверка менеджера.",
+      "csv": null
+    }
+  },
+  {
+    "case": "C09",
+    "input": "Труба стальная круглая Ø76 мм, стенка [неразборчиво], марка [неразборчиво], 60 м.",
+    "seconds": 4.72,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "833582c8d25941f8bc81996bc83e996c",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "833582c8d25941f8bc81996bc83e996c",
+      "escalate": true,
+      "reasons": [
+        "Позиция 1: уточните толщину стенки.",
+        "Позиция 1: уточните марку стали.",
+        "Низкая или недостаточная уверенность модели: требуется проверка менеджера."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 76.0,
+          "wall_mm": null,
+          "steel_grade": null,
+          "quantity": 60.0,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Труба стальная круглая Ø76 мм, стенка [неразборчиво], марка [неразборчиво], 60 м."
+        }
+      ],
+      "confidence": "medium",
+      "draft": "Добрый день! Позиция 1: уточните толщину стенки. Позиция 1: уточните марку стали. Низкая или недостаточная уверенность модели: требуется проверка менеджера.",
+      "csv": null
+    }
+  },
+  {
+    "case": "C10",
+    "input": "Уточните стоимость круглой трубы 108×4 мм, сталь 09Г2С. Количество сообщим позже, понадобится в метрах.",
+    "seconds": 4.84,
+    "http": 200,
+    "status_matches": true,
+    "values_match": true,
+    "has_csv": false,
+    "csv_status": 404,
+    "audit": {
+      "id": "a1fefc4d056548718be25bd79d409a30",
+      "status": "escalated"
+    },
+    "response": {
+      "id": "a1fefc4d056548718be25bd79d409a30",
+      "escalate": true,
+      "reasons": [
+        "Позиция 1: уточните количество.",
+        "Низкая или недостаточная уверенность модели: требуется проверка менеджера."
+      ],
+      "positions": [
+        {
+          "name": "труба",
+          "diameter_mm": 108.0,
+          "wall_mm": 4.0,
+          "steel_grade": "09Г2С",
+          "quantity": null,
+          "unit": "м",
+          "sku": null,
+          "gost": null,
+          "source": "Уточните стоимость круглой трубы 108×4 мм, сталь 09Г2С. Количество сообщим позже, понадобится в метрах."
+        }
+      ],
+      "confidence": "medium",
+      "draft": "Добрый день! Позиция 1: уточните количество. Низкая или недостаточная уверенность модели: требуется проверка менеджера.",
+      "csv": null
+    }
+  }
+]

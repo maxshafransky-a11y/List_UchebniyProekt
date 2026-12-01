@@ -1,0 +1,110 @@
+[
+  {
+    "id": "C01",
+    "text": "Запрос на поставку: труба 57×3,5 мм, сталь 20, 120 м.",
+    "expected": {
+      "escalate": false,
+      "positions": [
+        {"diameter_mm": 57, "wall_mm": 3.5, "steel_grade": "20", "quantity": 120, "unit": "м"}
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "text": "1. Труба Ø76×4 мм, сталь 20 — 60 м.\n2. Труба Ø89×5 мм, сталь 09Г2С — 12 шт.",
+    "expected": {
+      "escalate": false,
+      "positions": [
+        {"diameter_mm": 76, "wall_mm": 4, "steel_grade": "20", "quantity": 60, "unit": "м"},
+        {"diameter_mm": 89, "wall_mm": 5, "steel_grade": "09Г2С", "quantity": 12, "unit": "шт"}
+      ]
+    }
+  },
+  {
+    "id": "C03",
+    "text": "Труба наружный диаметр 108 мм, стенка 4,5 мм. Марка стали 20. Количество 12,5 м.",
+    "expected": {
+      "escalate": false,
+      "positions": [
+        {"diameter_mm": 108, "wall_mm": 4.5, "steel_grade": "20", "quantity": 12.5, "unit": "м"}
+      ]
+    }
+  },
+  {
+    "id": "C04",
+    "text": "Артикул 00125: труба 32×3 мм, ст. 20, ГОСТ 8734-75, 8 шт.",
+    "expected": {
+      "escalate": false,
+      "positions": [
+        {"diameter_mm": 32, "wall_mm": 3, "steel_grade": "20", "quantity": 8, "unit": "шт", "sku": "00125", "gost": "8734-75"}
+      ]
+    }
+  },
+  {
+    "id": "C05",
+    "text": "Поз. 1 — труба 57×3,5 мм, сталь 20, 120 м.\nПоз. 2 — труба Ø76 мм, сталь 20, 60 м.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 57, "wall_mm": 3.5, "steel_grade": "20", "quantity": 120, "unit": "м"},
+        {"diameter_mm": 76, "wall_mm": null, "steel_grade": "20", "quantity": 60, "unit": "м"}
+      ],
+      "ask_about": "Толщина стенки второй позиции"
+    }
+  },
+  {
+    "id": "C06",
+    "text": "Прошу трубу 48×3 мм в количестве 18 м. Марку стали пока не указали.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 48, "wall_mm": 3, "steel_grade": null, "quantity": 18, "unit": "м"}
+      ],
+      "ask_about": "Марка стали"
+    }
+  },
+  {
+    "id": "C07",
+    "text": "Труба 60×4 мм, сталь 20, количество 24. Единица измерения в заявке не указана.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 60, "wall_mm": 4, "steel_grade": "20", "quantity": 24, "unit": null}
+      ],
+      "ask_about": "Единица количества"
+    }
+  },
+  {
+    "id": "C08",
+    "text": "Поз. 1 — труба Ø89 мм, стенка 4 мм, сталь 20, 20 м. В примечании к позиции 1 указана толщина стенки 5 мм, подтверждения нет.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 89, "wall_mm": null, "steel_grade": "20", "quantity": 20, "unit": "м"}
+      ],
+      "ask_about": "Какую толщину стенки считать верной, 4 или 5 мм"
+    }
+  },
+  {
+    "id": "C09",
+    "text": "Труба стальная круглая Ø76 мм, стенка [неразборчиво], марка [неразборчиво], 60 м.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 76, "wall_mm": null, "steel_grade": null, "quantity": 60, "unit": "м"}
+      ],
+      "ask_about": "Толщина стенки и марка стали или читаемый оригинал"
+    }
+  },
+  {
+    "id": "C10",
+    "text": "Уточните стоимость круглой трубы 108×4 мм, сталь 09Г2С. Количество сообщим позже, понадобится в метрах.",
+    "expected": {
+      "escalate": true,
+      "positions": [
+        {"diameter_mm": 108, "wall_mm": 4, "steel_grade": "09Г2С", "quantity": null, "unit": "м"}
+      ],
+      "ask_about": "Количество в метрах"
+    }
+  }
+]

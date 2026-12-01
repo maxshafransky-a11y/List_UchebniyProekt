@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; color: #202b3a; }
+main { border: 2px solid #28618b; padding: 24px; }
+header { color: #28618b; font-weight: bold; border-bottom: 1px solid #28618b; padding-bottom: 10px; }
+h1 { font-size: 26px; }
+.label { color: #667; margin-bottom: 4px; }
+.quantity { font-size: 20px; font-weight: bold; margin-top: 0; }
